@@ -1,0 +1,195 @@
+.work-section {
+  background-color: var(--color-bg-paper);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.work-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.work-header__text {
+  margin-bottom: 0;
+}
+
+@media (min-width: 960px) {
+  .work-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .work-header__text {
+    max-width: 34rem;
+  }
+
+  .work-filters {
+    flex-shrink: 0;
+  }
+}
+
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.work-filter-btn {
+  padding: 0.52rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-bg-ivory);
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.work-filter-btn:hover,
+.work-filter-btn:focus-visible {
+  border-color: var(--color-crimson);
+  color: var(--color-crimson);
+}
+
+.work-filter-btn--active {
+  background-color: var(--color-bg-ink);
+  border-color: var(--color-bg-ink);
+  color: #ffffff;
+}
+
+.work-filter-btn--active:hover,
+.work-filter-btn--active:focus-visible {
+  background-color: var(--color-crimson);
+  border-color: var(--color-crimson);
+  color: #ffffff;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 680px) {
+  .work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-bg-ivory);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: transform 220ms var(--ease-out), box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.work-card:hover,
+.work-card:focus-within {
+  transform: translateY(-4px);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-md);
+}
+
+.work-card__media {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-bg-charcoal);
+}
+
+.work-card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 350ms var(--ease-out);
+}
+
+.work-card:hover .work-card__image,
+.work-card:focus-within .work-card__image {
+  transform: scale(1.04);
+}
+
+.work-card__badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(20, 21, 26, 0.84);
+  backdrop-filter: blur(6px);
+  color: var(--color-gold-light);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.work-card__body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.4rem 1.5rem 1.5rem;
+}
+
+.work-card__brand {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-crimson);
+  margin-bottom: 0.3rem;
+}
+
+.work-card__title {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 0.55rem;
+}
+
+.work-card__summary {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.work-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: color 160ms ease, gap 160ms ease;
+}
+
+.work-card__cta:hover,
+.work-card__cta:focus-visible {
+  color: var(--color-crimson);
+  gap: 0.65rem;
+}
+
+.work-disclaimer {
+  margin-top: 1.75rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}

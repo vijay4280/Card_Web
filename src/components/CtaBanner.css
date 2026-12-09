@@ -1,0 +1,69 @@
+.cta-banner {
+  padding-block: 3.5rem 4.5rem;
+  background-color: var(--color-bg-ivory);
+}
+
+.cta-banner__card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding: 2rem 1.75rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg-paper);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 900px) {
+  .cta-banner__card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2.75rem 3rem;
+  }
+}
+
+.cta-banner__content {
+  max-width: 40rem;
+}
+
+.cta-banner__eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-crimson);
+  margin-bottom: 0.55rem;
+}
+
+.cta-banner__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+  margin-bottom: 0.65rem;
+}
+
+.cta-banner__desc {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.cta-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}
+
+.cta-banner__actions .btn {
+  width: 100%;
+}
+
+@media (min-width: 480px) {
+  .cta-banner__actions .btn {
+    width: auto;
+  }
+}

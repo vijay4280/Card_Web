@@ -1,0 +1,232 @@
+import heroDecksImg from '../assets/hero-decks.jpg';
+import workCorporateImg from '../assets/work-corporate.jpg';
+import workHeritageImg from '../assets/work-heritage.jpg';
+import workCreativeImg from '../assets/work-creative.jpg';
+import workCinemaImg from '../assets/work-cinema.jpg';
+import workFintechImg from '../assets/work-fintech.jpg';
+import workTravelImg from '../assets/work-travel.jpg';
+
+export const HERO_MEDIA = {
+  src: heroDecksImg,
+  alt: 'Illustrative studio showcase of custom-printed linen playing card decks and embossed rigid tuck boxes by A India Print House',
+};
+
+export const NAV_LINKS = [
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Categories', to: '/categories' },
+  { label: 'Featured Work', to: '/work' },
+  { label: 'Contact', to: '/contact' },
+];
+
+export const ABOUT_HIGHLIGHTS = [
+  {
+    title: 'Multi-Generation Heritage',
+    description:
+      'Rooted in decades of Indian printmaking craftsmanship, pairing traditional press discipline with modern production workflows.',
+  },
+  {
+    title: 'Custom Decks & Packaging',
+    description:
+      'From card backs and custom court illustrations to bespoke tuck boxes, sleeves, and rigid gift packaging.',
+  },
+  {
+    title: 'Built for Brands & Creators',
+    description:
+      'Supporting corporate gifting, promotional campaigns, hospitality, travel souvenirs, and original tabletop card games.',
+  },
+  {
+    title: 'New Delhi Manufacturing',
+    description:
+      'Produced from our printing facility in Mayapuri Industrial Area, New Delhi, serving organizations across India and beyond.',
+  },
+];
+
+export const PRODUCTION_STEPS = [
+  {
+    step: '01',
+    title: 'Concept & Category Fit',
+    description:
+      'Align on deck format, card count, and intended use—whether corporate gifting, retail keepsake, classroom flashcard, or game night.',
+  },
+  {
+    step: '02',
+    title: 'Artwork & Structural Dielines',
+    description:
+      'Prepare card faces, custom backs, and matching tuck box or rigid sleeve layouts for clean bleed and sharp alignment.',
+  },
+  {
+    step: '03',
+    title: 'Printing, Coating & Finishing',
+    description:
+      'Consistent ink reproduction, protective card coatings, and tactile smooth or linen-style finishes built for clean handling.',
+  },
+  {
+    step: '04',
+    title: 'Cutting, Assembly & Dispatch',
+    description:
+      'Precision die-cutting, rounded corners, collating, boxing, and packed bulk dispatch from our New Delhi facility.',
+  },
+];
+
+export const PRODUCT_CATEGORIES = [
+  {
+    id: 'premium',
+    name: 'Premium Playing Cards',
+    suit: 'spade',
+    tagline: 'Signature decks crafted for smooth handling and refined presentation.',
+    description:
+      'Designed for luxury gifting, collectors, and hospitality lounges with tactile finishes and custom-fitted tuck cases.',
+    idealFor: 'Executive gifting, hospitality suites, collector editions',
+  },
+  {
+    id: 'promotional',
+    name: 'Promotional Decks',
+    suit: 'diamond',
+    tagline: 'Memorable brand touchpoints built for campaigns and launches.',
+    description:
+      'Turn everyday card games into lasting brand recall for events, trade shows, product launches, and marketing kits.',
+    idealFor: 'Brand activations, trade expos, product launch kits',
+  },
+  {
+    id: 'corporate',
+    name: 'Corporate & Branded',
+    suit: 'club',
+    tagline: 'Cohesive identity across every card face, back, and box.',
+    description:
+      'Tailored corporate gifting and employee welcome kits featuring brand colors, custom emblems, and bespoke box sleeves.',
+    idealFor: 'Client hampers, milestone gifts, onboarding kits',
+  },
+  {
+    id: 'educational',
+    name: 'Educational & Flash Cards',
+    suit: 'heart',
+    tagline: 'Clear, durable learning decks for classrooms and training.',
+    description:
+      'Readable typography, rounded corners, and sturdy card stock suited for schools, language decks, and interactive learning.',
+    idealFor: 'Schools, workshops, study decks, team training',
+  },
+  {
+    id: 'souvenir',
+    name: 'Souvenir & Collector Decks',
+    suit: 'diamond',
+    tagline: 'Story-driven keepsakes for destinations, museums, and retail.',
+    description:
+      'Illustrated decks celebrating landmarks, heritage motifs, and travel culture for curated merchandise shelves.',
+    idealFor: 'Tourism retail, museums, cultural merchandise',
+  },
+  {
+    id: 'poker',
+    name: 'Card Games & Poker Cards',
+    suit: 'spade',
+    tagline: 'Consistent cut, clean snap, and table-ready durability.',
+    description:
+      'Standard poker decks and custom tabletop card games engineered for frequent shuffling and crisp readability.',
+    idealFor: 'Tabletop creators, card clubs, custom game publishers',
+  },
+];
+
+export const FEATURED_WORK = [
+  {
+    id: 'youtube',
+    brand: 'YouTube',
+    title: 'Creator & Community Deck',
+    category: 'Promotional',
+    summary:
+      'Custom-branded promotional deck pairing bold crimson-and-obsidian card backs with matching rigid tuck packaging.',
+    image: workCorporateImg,
+    alt: 'Illustrative promotional custom playing card deck mockup inspired by YouTube creator branding',
+  },
+  {
+    id: 'royal-enfield',
+    brand: 'Royal Enfield',
+    title: 'Heritage Collector Edition',
+    category: 'Souvenir & Collector',
+    summary:
+      'Vintage-inspired collector deck featuring olive-and-brass styling, ornate filigree backs, and foil-accented box design.',
+    image: workHeritageImg,
+    alt: 'Illustrative heritage collector playing card deck mockup inspired by Royal Enfield',
+  },
+  {
+    id: 'adobe',
+    brand: 'Adobe',
+    title: 'Creative Studio Edition',
+    category: 'Corporate & Branded',
+    summary:
+      'Geometric studio deck designed for creative workshops and team gifting with clean minimalist color blocking.',
+    image: workCreativeImg,
+    alt: 'Illustrative creative studio custom card deck mockup inspired by Adobe',
+  },
+  {
+    id: 'netflix',
+    brand: 'Netflix',
+    title: 'Premiere & Entertainment Deck',
+    category: 'Promotional',
+    summary:
+      'Velvet-matte dark collector box and custom metallic-accented cards crafted for entertainment events and watch kits.',
+    image: workCinemaImg,
+    alt: 'Illustrative dark cinema collector playing card deck mockup inspired by Netflix',
+  },
+  {
+    id: 'cred',
+    brand: 'CRED',
+    title: 'Minimalist Member Gift Deck',
+    category: 'Corporate & Branded',
+    summary:
+      'Architectural obsidian and champagne-gold deck crafted for curated reward drops and executive gifting.',
+    image: workFintechImg,
+    alt: 'Illustrative minimalist obsidian and gold playing card deck mockup inspired by CRED',
+  },
+  {
+    id: 'makemytrip',
+    brand: 'MakeMyTrip',
+    title: 'Travel & Destination Deck',
+    category: 'Souvenir & Collector',
+    summary:
+      'Vibrant travel-stamp patterned playing cards and keepsake box tailored for brand campaigns and traveler giveaways.',
+    image: workTravelImg,
+    alt: 'Illustrative travel-themed souvenir playing card deck mockup inspired by MakeMyTrip',
+  },
+];
+
+export const WORK_FILTERS = [
+  'All',
+  'Corporate & Branded',
+  'Promotional',
+  'Souvenir & Collector',
+];
+
+export const WHY_CHOOSE_US = [
+  {
+    id: 'print-quality',
+    title: 'Vibrant, Crisp Print Quality',
+    description:
+      'Sharp registration, rich ink density, and consistent color reproduction across every card in a deck—from subtle gradients to bold brand palettes.',
+  },
+  {
+    id: 'custom-packaging',
+    title: 'Custom Designs & Packaging',
+    description:
+      'Tailor card backs, court faces, instruction inserts, tuck boxes, and outer gift sleeves to fit your brand identity or game concept.',
+  },
+  {
+    id: 'quality-materials',
+    title: 'Quality Materials & Finishes',
+    description:
+      'Carefully selected card stocks, protective coatings, and smooth or linen-style finishes built for clean shuffling and lasting feel.',
+  },
+  {
+    id: 'bulk-capability',
+    title: 'Bulk-Order Capability',
+    description:
+      'Structured production planning for corporate campaigns, retail launches, educational runs, and large-scale promotional distributions.',
+  },
+];
+
+export const CONTACT_DETAILS = {
+  company: 'A India Print House',
+  address: 'A-10/2, Mayapuri Industrial Area, Phase 1, New Delhi – 110064, India',
+  hours: 'Monday – Saturday, 10:00 AM – 7:00 PM',
+  email: 'marketingaiph7@gmail.com',
+  phones: ['+91-9810614016', '+91-9711145467'],
+};
