@@ -21,14 +21,14 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
               Decks Tailored for Every Format, Audience &amp; Occasion.
             </h2>
             <p className="section-subtitle">
-              Explore our core custom playing card and specialty deck lines. Select any
-              category below to pre-fill your enquiry.
+              Explore our core custom playing card and specialty deck lines. Open any
+              category page for full details or jump straight to an enquiry.
             </p>
           </div>
 
           {showViewAllLink && (
             <Link to="/categories" className="btn btn-outline categories-header__link">
-              <span>Explore Category Details</span>
+              <span>View All Categories</span>
               <ArrowRight size={17} aria-hidden="true" />
             </Link>
           )}
@@ -36,7 +36,11 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
 
         <div className="categories-grid">
           {PRODUCT_CATEGORIES.map((category) => (
-            <article key={category.id} className="category-card">
+            <article
+              key={category.id}
+              id={`category-${category.id}`}
+              className="category-card"
+            >
               <div className="category-card__top">
                 <span
                   className={`category-card__suit category-card__suit--${category.suit}`}
@@ -47,7 +51,14 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
                 <span className="category-card__tag">Custom Run</span>
               </div>
 
-              <h3 className="category-card__title">{category.name}</h3>
+              <h3 className="category-card__title">
+                <Link
+                  to={`/categories/${category.id}`}
+                  className="category-card__title-link"
+                >
+                  {category.name}
+                </Link>
+              </h3>
               <p className="category-card__tagline">{category.tagline}</p>
               <p className="category-card__desc">{category.description}</p>
 
@@ -57,14 +68,23 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
                 </p>
               )}
 
-              <button
-                type="button"
-                className="category-card__action"
-                onClick={() => handleEnquire(category.name)}
-              >
-                <span>Enquire about {category.name}</span>
-                <ArrowUpRight size={17} aria-hidden="true" />
-              </button>
+              <div className="category-card__actions">
+                <Link
+                  to={`/categories/${category.id}`}
+                  className="category-card__detail-link"
+                >
+                  <span>View Details</span>
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+                <button
+                  type="button"
+                  className="category-card__action"
+                  onClick={() => handleEnquire(category.name)}
+                >
+                  <span>Enquire</span>
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </button>
+              </div>
             </article>
           ))}
         </div>

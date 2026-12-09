@@ -7,16 +7,17 @@ Inspired by `www.aiphplayingcards.in` for brand context, product direction, and 
 ## Technology Stack
 
 - **React 19 (JavaScript)** — Component-based UI with clean state management
-- **React Router DOM (`react-router-dom`)** — Multi-page client-side routing (`/`, `/about`, `/categories`, `/work`, `/contact`, and `404` fallback)
+- **React Router DOM (`react-router-dom`)** — Multi-page client-side routing (`/`, `/about`, `/categories`, `/categories/:categoryId`, `/work`, `/contact`, and `404` fallback)
 - **Vite** — Fast development server and optimized production bundler
 - **Custom CSS + Design Tokens** — Modular component stylesheets (`src/styles/tokens.css`, `src/styles/global.css`) with responsive grids across mobile (`375px`), tablet (`768px`), and desktop (`1440px`)
 - **Lucide React** — Crisp UI iconography alongside custom SVG card suit icons and brand logo
 
 ## Pages & Implemented Features
 
+- **Header Dropdown & Mobile Accordion**: The `Categories` item in the header opens a dropdown menu (and expandable mobile accordion) with direct links to all 6 category pages plus `View all`.
 - **Home (`/`)**: Editorial hero with calls to action, brand introduction, 6 product category cards, 3 featured sample deck previews, 4 "Why Choose Us" manufacturing pillars, and enquiry CTA banner.
 - **About (`/about`)**: Multi-generational New Delhi heritage overview, 4-step production workflow, and key manufacturing strengths.
-- **Categories (`/categories`)**: All 6 custom deck categories (*Premium Playing Cards*, *Promotional Decks*, *Corporate & Branded*, *Educational & Flash Cards*, *Souvenir & Collector Decks*, and *Card Games & Poker Cards*) with ideal-use highlights and direct enquiry pre-fill links.
+- **Categories (`/categories`) & Category Detail Pages (`/categories/:categoryId`)**: Overview of all 6 custom deck categories plus dedicated detail pages (`/categories/premium`, `/categories/promotional`, `/categories/corporate`, `/categories/educational`, `/categories/souvenir`, `/categories/poker`) with customization options, common applications, category switcher, and direct enquiry pre-fill links.
 - **Featured Work (`/work`)**: Interactive category filter (*All*, *Corporate & Branded*, *Promotional*, *Souvenir & Collector*) across 6 sample decks (*YouTube*, *Royal Enfield*, *Adobe*, *Netflix*, *CRED*, *MakeMyTrip*), with direct enquiry pre-fill links.
 - **Contact & Enquiry (`/contact`)**: New Delhi workshop contact details, clickable email/phone links, query-parameter pre-selection when arriving from Categories or Featured Work, client-side validation (name, phone, email, category, message), and accessible confirmation state.
 - **Responsive & Accessible UX**: Sticky header with active route state, accessible mobile drawer menu, keyboard focus outlines, skip-to-content link, dynamic per-page titles/meta descriptions, and zero horizontal overflow across `375px`, `768px`, and `1440px` widths.

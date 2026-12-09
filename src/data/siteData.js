@@ -78,6 +78,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Designed for luxury gifting, collectors, and hospitality lounges with tactile finishes and custom-fitted tuck cases.',
     idealFor: 'Executive gifting, hospitality suites, collector editions',
+    image: heroDecksImg,
+    imageAlt: 'Illustrative showcase of premium custom playing cards and embossed tuck boxes',
+    overview:
+      'Our Premium Playing Cards line is built for brands, collectors, and hospitality properties seeking an elevated card-handling feel alongside bespoke box presentation.',
+    customizations: [
+      'Custom card back patterns and border treatments',
+      'Standard or custom-illustrated court cards and aces',
+      'Smooth or linen-textured surface finishes',
+      'Tailored tuck boxes, rigid gift boxes, or outer sleeves',
+    ],
+    useCases: [
+      'Luxury hospitality and private lounge amenities',
+      'Milestone commemorative editions',
+      'Boutique retail and collector releases',
+    ],
   },
   {
     id: 'promotional',
@@ -87,6 +102,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Turn everyday card games into lasting brand recall for events, trade shows, product launches, and marketing kits.',
     idealFor: 'Brand activations, trade expos, product launch kits',
+    image: workCorporateImg,
+    imageAlt: 'Illustrative promotional playing card deck mockup with custom rigid box',
+    overview:
+      'Promotional Decks transform high-engagement tabletop play into a tactile brand keepsake—putting your logo, campaign visual language, and messaging directly in recipients’ hands.',
+    customizations: [
+      'Brand-matched card backs and campaign colorways',
+      'Custom joker or promotional insert cards',
+      'Coordinated tuck boxes ready for event distribution',
+      'Scalable production for regional or national campaigns',
+    ],
+    useCases: [
+      'Product launches and press kits',
+      'Trade shows, expos, and festival activations',
+      'Consumer giveaway and loyalty promotions',
+    ],
   },
   {
     id: 'corporate',
@@ -96,6 +126,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Tailored corporate gifting and employee welcome kits featuring brand colors, custom emblems, and bespoke box sleeves.',
     idealFor: 'Client hampers, milestone gifts, onboarding kits',
+    image: workFintechImg,
+    imageAlt: 'Illustrative minimalist corporate gift playing card deck mockup',
+    overview:
+      'Designed for corporate gifting, partner appreciation, and internal culture kits, Corporate & Branded decks carry your visual identity seamlessly from outer packaging to the final card.',
+    customizations: [
+      'Cohesive corporate branding across box and deck',
+      'Custom typography, icons, or team-themed court cards',
+      'Clean matte, satin, or foil-inspired box styling',
+      'Individual shrink-wrapping or multi-deck gift sets',
+    ],
+    useCases: [
+      'Festive and year-end client gifting hampers',
+      'Employee onboarding and offsite welcome kits',
+      'Leadership summits and partner conferences',
+    ],
   },
   {
     id: 'educational',
@@ -105,6 +150,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Readable typography, rounded corners, and sturdy card stock suited for schools, language decks, and interactive learning.',
     idealFor: 'Schools, workshops, study decks, team training',
+    image: workCreativeImg,
+    imageAlt: 'Illustrative creative educational flashcard deck and box mockup',
+    overview:
+      'Educational & Flash Cards are produced with clarity and repeated classroom handling in mind—supporting structured curricula, visual memory aids, and interactive workshop decks.',
+    customizations: [
+      'Custom deck sizes and variable card counts',
+      'High-contrast typography and clear double-sided layouts',
+      'Rounded corners for comfortable everyday handling',
+      'Sturdy storage boxes and instruction or index cards',
+    ],
+    useCases: [
+      'Phonics, vocabulary, and STEM study decks',
+      'Corporate workshops and design-thinking prompts',
+      'Activity packs for schools and learning publishers',
+    ],
   },
   {
     id: 'souvenir',
@@ -114,6 +174,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Illustrated decks celebrating landmarks, heritage motifs, and travel culture for curated merchandise shelves.',
     idealFor: 'Tourism retail, museums, cultural merchandise',
+    image: workTravelImg,
+    imageAlt: 'Illustrative travel and heritage souvenir playing card deck mockup',
+    overview:
+      'Souvenir & Collector Decks turn iconic cities, heritage architecture, and cultural stories into compact, giftable keepsakes suited for museum shops, travel brands, and curated retail.',
+    customizations: [
+      '54-card illustrated faces celebrating regional themes',
+      'Heritage, botanical, or travel-stamp card backs',
+      'Retail-ready tuck boxes and keepsake sleeves',
+      'Bespoke storytelling inserts or collector numbering',
+    ],
+    useCases: [
+      'Museum, gallery, and cultural institution stores',
+      'Destination, airline, and travel retail merchandise',
+      'Regional heritage and festival gift collections',
+    ],
   },
   {
     id: 'poker',
@@ -123,6 +198,21 @@ export const PRODUCT_CATEGORIES = [
     description:
       'Standard poker decks and custom tabletop card games engineered for frequent shuffling and crisp readability.',
     idealFor: 'Tabletop creators, card clubs, custom game publishers',
+    image: workHeritageImg,
+    imageAlt: 'Illustrative heritage collector and poker playing card deck mockup',
+    overview:
+      'Whether producing classic poker-format decks or original tabletop card games with bespoke mechanics, we focus on uniform card cutting, readable indices, and dependable shuffling performance.',
+    customizations: [
+      'Poker-format or custom tabletop card dimensions',
+      'Smooth protective coatings for frequent table play',
+      'Custom rulebooks, scorecards, and divider inserts',
+      'Fitted tuck boxes or rigid two-piece game boxes',
+    ],
+    useCases: [
+      'Independent tabletop and strategy card games',
+      'Card clubs, tournaments, and hospitality gaming',
+      'Family party games and custom-rule decks',
+    ],
   },
 ];
 

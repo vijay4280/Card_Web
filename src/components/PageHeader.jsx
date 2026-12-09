@@ -2,7 +2,13 @@ import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import './PageHeader.css';
 
-export function PageHeader({ eyebrow, title, description, currentLabel }) {
+export function PageHeader({
+  eyebrow,
+  title,
+  description,
+  currentLabel,
+  parentLink = null,
+}) {
   return (
     <section className="page-header">
       <div className="page-header__backdrop" aria-hidden="true" />
@@ -11,6 +17,14 @@ export function PageHeader({ eyebrow, title, description, currentLabel }) {
           <Link to="/" className="page-breadcrumb__link">
             Home
           </Link>
+          {parentLink && (
+            <>
+              <ChevronRight size={14} aria-hidden="true" />
+              <Link to={parentLink.to} className="page-breadcrumb__link">
+                {parentLink.label}
+              </Link>
+            </>
+          )}
           <ChevronRight size={14} aria-hidden="true" />
           <span aria-current="page" className="page-breadcrumb__current">
             {currentLabel}

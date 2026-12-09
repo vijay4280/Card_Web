@@ -61,6 +61,7 @@
 .category-card {
   display: flex;
   flex-direction: column;
+  scroll-margin-top: calc(var(--header-height) + 1.25rem);
   padding: 1.75rem;
   border-radius: var(--radius-md);
   background-color: var(--color-bg-paper);
@@ -131,6 +132,15 @@
   margin-bottom: 0.45rem;
 }
 
+.category-card__title-link {
+  transition: color 160ms ease;
+}
+
+.category-card__title-link:hover,
+.category-card__title-link:focus-visible {
+  color: var(--color-crimson);
+}
+
 .category-card__tagline {
   font-size: 0.95rem;
   font-weight: 600;
@@ -146,26 +156,50 @@
   flex-grow: 1;
 }
 
+.category-card__actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+}
+
+.category-card__detail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.72rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-bg-ivory);
+  color: var(--color-text-primary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.category-card__detail-link:hover,
+.category-card__detail-link:focus-visible {
+  border-color: var(--color-bg-ink);
+  background-color: var(--color-bg-sand);
+}
+
 .category-card__action {
   display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  width: 100%;
-  padding: 0.75rem 1rem;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.72rem 0.95rem;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--color-border);
-  background-color: var(--color-bg-ivory);
-  color: var(--color-text-primary);
-  font-size: 0.88rem;
+  border: 1px solid var(--color-crimson);
+  background-color: var(--color-crimson);
+  color: #ffffff;
+  font-size: 0.86rem;
   font-weight: 600;
-  text-align: left;
-  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+  transition: background-color 180ms ease, border-color 180ms ease;
 }
 
 .category-card__action:hover,
 .category-card__action:focus-visible {
-  background-color: var(--color-crimson);
-  border-color: var(--color-crimson);
-  color: #ffffff;
+  background-color: var(--color-crimson-hover);
+  border-color: var(--color-crimson-hover);
 }
