@@ -104,6 +104,7 @@ export function CategoryDetailPage() {
                 src={category.image}
                 alt={category.imageAlt}
                 className="category-detail__image"
+                loading="eager"
               />
               <p className="category-detail__caption">
                 Illustrative deck showcase representing {category.name}.
@@ -129,6 +130,41 @@ export function CategoryDetailPage() {
           </aside>
         </div>
       </section>
+
+      {category.gallery && category.gallery.length > 0 && (
+        <section className="section category-gallery-section">
+          <div className="container">
+            <div className="section-header">
+              <p className="section-eyebrow">Visual Gallery</p>
+              <h2 className="section-title">
+                {category.name} — Deck &amp; Packaging Inspiration
+              </h2>
+              <p className="section-subtitle">
+                Illustrative mockups highlighting card finishes, print detailing, and
+                custom packaging formats suited for {category.name.toLowerCase()}.
+              </p>
+            </div>
+
+            <div className="category-gallery-grid">
+              {category.gallery.map((photo) => (
+                <figure key={photo.caption} className="category-gallery-card">
+                  <div className="category-gallery-card__media">
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      className="category-gallery-card__image"
+                      loading="eager"
+                    />
+                  </div>
+                  <figcaption className="category-gallery-card__caption">
+                    {photo.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <CtaBanner
         title={`Ready to Start Your ${category.name} Project?`}

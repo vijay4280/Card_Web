@@ -80,6 +80,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Executive gifting, hospitality suites, collector editions',
     image: heroDecksImg,
     imageAlt: 'Illustrative showcase of premium custom playing cards and embossed tuck boxes',
+    gallery: [
+      {
+        src: heroDecksImg,
+        alt: 'Fanned linen-textured custom playing cards beside embossed matte black and burgundy boxes',
+        caption: 'Linen-textured card stock & foil-accented rigid tuck boxes',
+      },
+      {
+        src: workFintechImg,
+        alt: 'Minimalist obsidian and gold collector playing card deck with rigid gift box',
+        caption: 'Champagne-gold edge & sleeve presentation',
+      },
+      {
+        src: workCinemaImg,
+        alt: 'Dark velvet-matte collector playing card box with crimson geometric card backs',
+        caption: 'Collector-grade dark matte packaging',
+      },
+    ],
     overview:
       'Our Premium Playing Cards line is built for brands, collectors, and hospitality properties seeking an elevated card-handling feel alongside bespoke box presentation.',
     customizations: [
@@ -104,6 +121,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Brand activations, trade expos, product launch kits',
     image: workCorporateImg,
     imageAlt: 'Illustrative promotional playing card deck mockup with custom rigid box',
+    gallery: [
+      {
+        src: workCorporateImg,
+        alt: 'Red and obsidian promotional playing cards fanned beside a custom tuck box',
+        caption: 'Brand-matched geometric card backs & rigid tuck box',
+      },
+      {
+        src: workCinemaImg,
+        alt: 'Premiere event promotional playing card deck in dark collector packaging',
+        caption: 'Event & campaign premiere deck styling',
+      },
+      {
+        src: workCreativeImg,
+        alt: 'Vibrant studio promotional card deck with clean modern packaging',
+        caption: 'Modern full-bleed color promotional edition',
+      },
+    ],
     overview:
       'Promotional Decks transform high-engagement tabletop play into a tactile brand keepsake—putting your logo, campaign visual language, and messaging directly in recipients’ hands.',
     customizations: [
@@ -128,6 +162,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Client hampers, milestone gifts, onboarding kits',
     image: workFintechImg,
     imageAlt: 'Illustrative minimalist corporate gift playing card deck mockup',
+    gallery: [
+      {
+        src: workFintechImg,
+        alt: 'Obsidian and champagne-gold corporate gift playing card deck',
+        caption: 'Executive corporate gifting deck & rigid box',
+      },
+      {
+        src: workCreativeImg,
+        alt: 'Minimalist studio-branded corporate deck and packaging',
+        caption: 'Team welcome kit & studio workshop deck',
+      },
+      {
+        src: heroDecksImg,
+        alt: 'Bespoke corporate playing card decks with embossed detailing',
+        caption: 'Embossed crest & signature gift packaging',
+      },
+    ],
     overview:
       'Designed for corporate gifting, partner appreciation, and internal culture kits, Corporate & Branded decks carry your visual identity seamlessly from outer packaging to the final card.',
     customizations: [
@@ -152,6 +203,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Schools, workshops, study decks, team training',
     image: workCreativeImg,
     imageAlt: 'Illustrative creative educational flashcard deck and box mockup',
+    gallery: [
+      {
+        src: workCreativeImg,
+        alt: 'Illustrated educational deck cards and sturdy storage box on studio desk',
+        caption: 'Color-coded learning cards & durable tuck box',
+      },
+      {
+        src: workTravelImg,
+        alt: 'Colorful illustrated flashcard-style deck with themed card backs',
+        caption: 'High-contrast graphic layouts for visual recall',
+      },
+      {
+        src: workCorporateImg,
+        alt: 'Structured custom card deck arranged neatly beside rigid storage case',
+        caption: 'Repeated classroom & workshop handling durability',
+      },
+    ],
     overview:
       'Educational & Flash Cards are produced with clarity and repeated classroom handling in mind—supporting structured curricula, visual memory aids, and interactive workshop decks.',
     customizations: [
@@ -176,6 +244,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Tourism retail, museums, cultural merchandise',
     image: workTravelImg,
     imageAlt: 'Illustrative travel and heritage souvenir playing card deck mockup',
+    gallery: [
+      {
+        src: workTravelImg,
+        alt: 'Vibrant travel-themed souvenir playing cards and illustrated box',
+        caption: 'Destination & travel-inspired collector packaging',
+      },
+      {
+        src: workHeritageImg,
+        alt: 'Olive and gold filigree heritage collector playing card deck',
+        caption: 'Heritage museum & keepsake edition finish',
+      },
+      {
+        src: heroDecksImg,
+        alt: 'Custom souvenir playing card decks arranged on dark slate craft surface',
+        caption: 'Retail-ready boxed presentation',
+      },
+    ],
     overview:
       'Souvenir & Collector Decks turn iconic cities, heritage architecture, and cultural stories into compact, giftable keepsakes suited for museum shops, travel brands, and curated retail.',
     customizations: [
@@ -200,6 +285,23 @@ export const PRODUCT_CATEGORIES = [
     idealFor: 'Tabletop creators, card clubs, custom game publishers',
     image: workHeritageImg,
     imageAlt: 'Illustrative heritage collector and poker playing card deck mockup',
+    gallery: [
+      {
+        src: workHeritageImg,
+        alt: 'Classic court and ace faces fanned beside custom-printed game box',
+        caption: 'Crisp court faces, indices & classic deck handling',
+      },
+      {
+        src: heroDecksImg,
+        alt: 'Fanned poker-format playing cards with custom backs and tuck boxes',
+        caption: 'Uniform cut & clean fan performance',
+      },
+      {
+        src: workCinemaImg,
+        alt: 'Dark tabletop card game deck with metallic red geometric card backs',
+        caption: 'Custom tabletop & card game box editions',
+      },
+    ],
     overview:
       'Whether producing classic poker-format decks or original tabletop card games with bespoke mechanics, we focus on uniform card cutting, readable indices, and dependable shuffling performance.',
     customizations: [

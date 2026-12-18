@@ -41,7 +41,17 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
               id={`category-${category.id}`}
               className="category-card"
             >
-              <div className="category-card__top">
+              <Link
+                to={`/categories/${category.id}`}
+                className="category-card__media"
+                aria-label={`View ${category.name} details`}
+              >
+                <img
+                  src={category.image}
+                  alt={category.imageAlt}
+                  className="category-card__image"
+                  loading="eager"
+                />
                 <span
                   className={`category-card__suit category-card__suit--${category.suit}`}
                   aria-hidden="true"
@@ -49,41 +59,43 @@ export function CategoriesSection({ showIdealFor = false, showViewAllLink = fals
                   <SuitIcon suit={category.suit} className="category-card__suit-svg" />
                 </span>
                 <span className="category-card__tag">Custom Run</span>
-              </div>
+              </Link>
 
-              <h3 className="category-card__title">
-                <Link
-                  to={`/categories/${category.id}`}
-                  className="category-card__title-link"
-                >
-                  {category.name}
-                </Link>
-              </h3>
-              <p className="category-card__tagline">{category.tagline}</p>
-              <p className="category-card__desc">{category.description}</p>
+              <div className="category-card__body">
+                <h3 className="category-card__title">
+                  <Link
+                    to={`/categories/${category.id}`}
+                    className="category-card__title-link"
+                  >
+                    {category.name}
+                  </Link>
+                </h3>
+                <p className="category-card__tagline">{category.tagline}</p>
+                <p className="category-card__desc">{category.description}</p>
 
-              {showIdealFor && (
-                <p className="category-card__ideal">
-                  <strong>Ideal for:</strong> {category.idealFor}
-                </p>
-              )}
+                {showIdealFor && (
+                  <p className="category-card__ideal">
+                    <strong>Ideal for:</strong> {category.idealFor}
+                  </p>
+                )}
 
-              <div className="category-card__actions">
-                <Link
-                  to={`/categories/${category.id}`}
-                  className="category-card__detail-link"
-                >
-                  <span>View Details</span>
-                  <ArrowRight size={15} aria-hidden="true" />
-                </Link>
-                <button
-                  type="button"
-                  className="category-card__action"
-                  onClick={() => handleEnquire(category.name)}
-                >
-                  <span>Enquire</span>
-                  <ArrowUpRight size={16} aria-hidden="true" />
-                </button>
+                <div className="category-card__actions">
+                  <Link
+                    to={`/categories/${category.id}`}
+                    className="category-card__detail-link"
+                  >
+                    <span>View Details</span>
+                    <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
+                  <button
+                    type="button"
+                    className="category-card__action"
+                    onClick={() => handleEnquire(category.name)}
+                  >
+                    <span>Enquire</span>
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </button>
+                </div>
               </div>
             </article>
           ))}
